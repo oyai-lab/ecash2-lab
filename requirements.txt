@@ -1,0 +1,2 @@
+pynacl>=1.5   # tested with 1.6.2; imported by the public eCash 2 release
+py_arkworks_bls12381>=0.5   # tested with 0.5.0; imported by the public eCash 2 release
